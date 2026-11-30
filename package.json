@@ -1,0 +1,14 @@
+{
+  "name": "evalmatrix-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline prompt matrix evaluator for webhook fixtures.",
+  "author": "atantoshka",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/evalmatrix.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "eval": "node --experimental-strip-types src/evalmatrix.ts"
+  }
+}
