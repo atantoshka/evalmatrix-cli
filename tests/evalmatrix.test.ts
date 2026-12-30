@@ -45,6 +45,11 @@ test('scorePrompt applies length penalty', () => {
   assert.equal(long.score, 50);
 });
 
+test('scorePrompt handles empty required list', () => {
+  const scored = scorePrompt('anything', [], 20);
+  assert.equal(scored.score, 100);
+});
+
 test('runMatrix sorts variants then fixtures', () => {
   const config = parseMatrix(MATRIX);
   const rows = runMatrix(config);
